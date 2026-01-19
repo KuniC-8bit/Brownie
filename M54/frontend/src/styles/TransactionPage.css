@@ -1,0 +1,19 @@
+.transaction-page {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.form-section {
+  height: fit-content;
+}
+
+.list-section {
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .transaction-page {
+    grid-template-columns: 1fr;
+  }
+}
